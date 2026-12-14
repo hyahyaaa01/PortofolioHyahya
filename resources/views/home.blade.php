@@ -67,12 +67,12 @@
 
                 <div class="text">
                     <h3>Hi, I'm</h3>
-                    <h1>Hilmi Yahya</h1>
+                    <h1>Hilmi Yahya</h1>    
                     <span>Programmer | Dev</span>
                 </div>
 
                 <div class="btn-group">
-                    <a class="btn" href="cv.pdf" download>Download CV</a>
+                    <a class="btn" href="hyahyaaa_CV.pdf" download>Download CV</a>
                     <a class="btn" href="mailto:hyahyainspiration@gmail.com">Contact</a>
                 </div>
 
@@ -210,7 +210,6 @@
         @endforeach
         </div>
     </section>
-
 
     <section id="contact" class="contact scroll-animate show">
         <div class="input-box">
